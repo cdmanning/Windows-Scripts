@@ -21,3 +21,4 @@ This is a collection of simple Windows scripts to shortcut infrequent tasks.
 | **Open-Installed-Apps-Folder.bat** | Opens the Windows directory where the shortcuts to installed applications can be found. |
 | **Identify-P2P-Connections.bat** | Used to identify Peer-To-Peer connections by matching an executable's PID in the Windows Task Manager with the listed connections. |
 | **Create-Invisible-Folder.bat** | Creates a **invisible folder** in the current directory without an icon or name. |
+| **Open-Startup-Apps-Folder.bat** | Opens the Windows Startup folder where shortcuts to programs that can run automatically on startup are stored. |
