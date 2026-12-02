@@ -20,5 +20,21 @@ This is a collection of simple Windows scripts to shortcut infrequent tasks.
 | **Quick-Access-Listening-Settings.bat** | Open settings to input sound devices to turn on/off listening. |
 | **Open-Installed-Apps-Folder.bat** | Opens the Windows directory where the shortcuts to installed applications can be found. |
 | **Identify-P2P-Connections.bat** | Used to identify Peer-To-Peer connections by matching an executable's PID in the Windows Task Manager with the listed connections. |
-| **Create-Invisible-Folder.bat** | Creates a **invisible folder** in the current directory without an icon or name. |
+| **Create-Invisible-Folder.bat** | Creates an **invisible folder** in the current directory without an icon or name. |
 | **Open-Startup-Apps-Folder.bat** | Opens the Windows Startup folder where shortcuts to programs that can run automatically on startup are stored. |
+| **Edit-Claude-Config.bat** | Opens configuration file in the standard directory for a Claude Desktop installation. |
+
+---
+
+## 🔍 Running Scripts from Windows Search
+You can launch any `.bat` script in this repository directly from Windows Search:
+
+1. Download the repository to a permanent location on your PC.
+2. Open your Start Menu Programs folder by pressing <kbd>Win</kbd> + <kbd>R</kbd>, then type `shell:programs`, and press <kbd>Enter</kbd>.
+3. Create a new shortcut by right-clicking inside the `Programs` folder, select the **New > Shortcut** option.
+4. Set the target of the shortcut to your desired `.bat` script such as: 
+`"C:\Users\<YOUR_USER>\<PATH-TO>\<DESIRED_SCRIPT>.bat"`
+5. Give the shortcut the name you want to type into Windows Search when running the script.
+6. You can now run the script at any time from the Search Bar.
+    * If you find the console window flash to be annoying, you can stop it by right-clicking the shortcut and setting **Properties > Run: Minimized**.
+
