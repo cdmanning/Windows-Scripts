@@ -37,6 +37,6 @@ You can launch any `.bat` script in this repository directly from Windows Search
 `"C:\Users\<YOUR_USER>\<PATH-TO>\<DESIRED_SCRIPT>.bat"`
 5. Give the shortcut the name you want to type into Windows Search when running the script.
 6. You can now run the script at any time from the Search Bar.
-    * If you find the console window flash to be annoying, you can stop it by right-clicking the shortcut and setting **Properties > Run: Minimized**.
+    * If you find the console window flash to be annoying, you can stop it by right-clicking the shortcut and setting **Properties** → **Run: Minimized**.
 
 > **Note:** Shortcut (`.lnk`) files will work even when the underlying `.bat` file's contents are updated, as long as the script's filename and folder path stay the same.
