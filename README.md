@@ -23,6 +23,7 @@ This is a collection of simple Windows scripts to shortcut infrequent tasks.
 | **Create-Invisible-Folder.bat** | Creates an **invisible folder** in the current directory without an icon or name. |
 | **Open-Startup-Apps-Folder.bat** | Opens the Windows Startup folder where shortcuts to programs that can run automatically on startup are stored. |
 | **Edit-Claude-Config.bat** | Opens configuration file in the standard directory for a Claude Desktop installation. |
+| **Remove-Shortcut-Indicators.bat** | Removes the shortcut indicators from desktop icons |
 
 ---
 
