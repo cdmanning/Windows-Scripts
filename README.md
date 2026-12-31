@@ -1,10 +1,10 @@
-# 🛠️ Windows Batch Scripts
+# Windows Batch Scripts
 
 This is a collection of simple Windows scripts to shortcut infrequent tasks.
 
 ---
 
-## 📜 Available Scripts
+## Available Scripts
 
 | Script Name | Purpose |
 | :--- | :--- |
@@ -27,7 +27,7 @@ This is a collection of simple Windows scripts to shortcut infrequent tasks.
 
 ---
 
-## 🔍 Running Scripts from Windows Search
+## Running Scripts from Windows Search
 You can launch any `.bat` script in this repository directly from Windows Search:
 
 1. Download the repository to a permanent location on your PC.
